@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RMDataManager", "RMDataManager\RMDataManager.csproj", "{70B9C127-CA2F-4EF8-B86A-F5FCAF12170D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RMDesktopUI", "RMDesktopUI\RMDesktopUI.csproj", "{8F8CE759-E5C4-4964-B5FE-837EEF3B5D05}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "RMData", "RMData\RMData.sqlproj", "{A5909172-098C-4448-9AE3-2B4349C81ADE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,16 @@ Global
 		{70B9C127-CA2F-4EF8-B86A-F5FCAF12170D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{70B9C127-CA2F-4EF8-B86A-F5FCAF12170D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{70B9C127-CA2F-4EF8-B86A-F5FCAF12170D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F8CE759-E5C4-4964-B5FE-837EEF3B5D05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F8CE759-E5C4-4964-B5FE-837EEF3B5D05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F8CE759-E5C4-4964-B5FE-837EEF3B5D05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F8CE759-E5C4-4964-B5FE-837EEF3B5D05}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5909172-098C-4448-9AE3-2B4349C81ADE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5909172-098C-4448-9AE3-2B4349C81ADE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5909172-098C-4448-9AE3-2B4349C81ADE}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{A5909172-098C-4448-9AE3-2B4349C81ADE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5909172-098C-4448-9AE3-2B4349C81ADE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5909172-098C-4448-9AE3-2B4349C81ADE}.Release|Any CPU.Deploy.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
